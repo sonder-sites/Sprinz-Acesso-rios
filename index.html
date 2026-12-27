@@ -4,16 +4,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head><body>
 <p class="aviso">Prévia para aprovação. Este não é o site oficial.</p>
+<header><img src="logo.png" alt="Sprinz Produtos Esotéricos"><nav><a href="#intencao">Pedras</a><a href="#monte">Monte a sua</a><a href="#onde">Onde fica</a></nav></header>
 <section class="topo"><div><h1>Vista-se de energia</h1>
 <p style="margin:16px 0 24px">Cristais, acessórios, incensos e decoração em Aracaju, desde 2019. Escolha com calma e venha sentir de perto.</p>
 <a class="btn cheio" href="#intencao">Escolher minha pedra</a> <a class="btn" href="#onde">Ver onde fica</a></div>
-<img src="loja.jpg" alt="Geodo azul na loja, com a placa Vista-se de energia"></section>
+<div class="palco"><img src="loja.jpg" alt="Geodo azul na loja, com a placa Vista-se de energia"><i class="gema g1"></i><i class="gema g2"></i></div></section>
 
-<section id="intencao"><h2>O que você busca hoje?</h2><p>Toque em uma intenção.</p>
-<div class="chips" id="chips"></div><div id="pedra" aria-live="polite"></div></section>
+<section id="intencao"><div class="fala"><img src="guia.png" alt="Guia da Sprinz"><p>Oi, eu vim te guiar. Toque no que você busca.</p></div><h2>O que você busca hoje?</h2>
+<div class="chips" id="chips"></div><div class="duo"><i class="gema grande" aria-hidden="true"></i><div id="pedra" aria-live="polite"></div></div></section>
+<section id="monte"><h2>Agora vista a sua</h2><p>Escolha a peça. A cor segue a pedra que você selecionou.</p>
+<div class="chips"><button data-p="colar" aria-pressed="true">Colar</button><button data-p="pulseira" aria-pressed="false">Pulseira</button></div>
+<svg id="joia" viewBox="0 0 300 300" role="img" aria-label="Ilustração da peça"></svg>
+<p style="text-align:center"><a class="btn" id="pedir" data-msg="">Perguntar se tem na loja</a></p></section>
 
 <section><h2>Peças para levar com você</h2><p style="margin-bottom:20px">Cada pedra natural é única. Pergunte o que está disponível hoje.</p>
-<div class="grade">
+<div class="grade trilho">
 <figure><img src="colares.jpg" alt="Colares de pedras coloridas"><figcaption>Colares</figcaption><a data-msg="Quero ver os colares">Ver disponíveis</a></figure>
 <figure><img src="brincos.jpg" alt="Brincos com pedra roxa"><figcaption>Brincos</figcaption><a data-msg="Quero ver os brincos">Ver disponíveis</a></figure>
 <figure><img src="anel.jpg" alt="Anel de ágata rosa"><figcaption>Anéis</figcaption><a data-msg="Quero ver os anéis">Ver disponíveis</a></figure>
@@ -21,7 +26,7 @@
 <figure><img src="arvore.jpg" alt="Árvore de pedras verdes"><figcaption>Para a casa</figcaption><a data-msg="Quero ver a decoração">Ver disponíveis</a></figure>
 </div></section>
 
-<section class="escuro"><h2>Escolha uma carta</h2><p>Respire e siga sua intuição.</p>
+<section class="escuro"><img class="mini" src="guia.png" alt=""><h2>Escolha uma carta</h2><p>Respire e siga sua intuição.</p>
 <div><button data-c="Equilíbrio: cuide do seu tempo com gentileza.">Carta 1</button><button data-c="Intuição: escute o que você já sabe.">Carta 2</button><button data-c="Recomeço: dê um pequeno passo hoje.">Carta 3</button></div>
 <p id="carta" aria-live="polite"></p></section>
 
