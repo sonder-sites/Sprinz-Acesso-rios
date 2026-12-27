@@ -45,3 +45,8 @@ header img{width:64px}nav{display:flex;gap:14px}nav a{color:var(--roxo);font-wei
 .brilho{position:fixed;width:8px;height:8px;background:var(--ouro);rotate:45deg;pointer-events:none;animation:some .7s forwards}
 @keyframes some{to{opacity:0;transform:translateY(20px) scale(.2)}}
 .revela{opacity:0;transform:translateY(24px);transition:.7s}.visto{opacity:1;transform:none}
+
+.zap{position:fixed;left:auto;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));width:62px;height:62px;margin:0;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 8px 24px #0005;z-index:20;animation:pulsa 2.6s infinite}
+.zap svg{width:36px}@keyframes pulsa{0%{box-shadow:0 0 0 0 #1fa85599}70%,100%{box-shadow:0 0 0 18px #1fa85500}}
+.palco{min-width:0}#fada{width:100%;max-width:440px;aspect-ratio:3/4;display:block;margin:auto;filter:drop-shadow(0 0 28px #b58ad0aa)}
+.nota{font-size:13px;opacity:.75}
